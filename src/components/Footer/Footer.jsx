@@ -32,18 +32,27 @@ const Footer = () => {
             </li>
           </ul>
           <hr className="left"></hr>
+          
           <div className="social-icons">
             <div className="icon">
+              <Link to={`https://facebook.com/aryavarta-trips`}>
               <FaFacebook />
+            </Link>
             </div>
             <div className="icon">
+            <Link to={`https://tweeter.com/aryavarta-trips`}>
               <FaTwitter />
+              </Link>
             </div>
             <div className="icon">
+            <Link to={`https://instagram.com/aryavarta-trips`}>
               <FaInstagram />
+              </Link>
             </div>
             <div className="icon">
+            <Link to={`https://linkedin.com/aryavarta-trips`}>
               <FaLinkedin />
+              </Link>
             </div>
           </div>
 

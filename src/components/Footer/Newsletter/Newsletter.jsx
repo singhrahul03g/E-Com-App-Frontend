@@ -5,6 +5,7 @@ import { FaFacebook } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaTwitter } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const Newsletter = () => {
 
@@ -33,20 +34,30 @@ const Newsletter = () => {
           <div className="text">
             Will be used in accordance with our privacy policy
           </div>
-          <div className="social-icons">
+
+           <div className="social-icons">
             <div className="icon">
+              <Link to={`https://facebook.com/aryavarta-trips`}>
               <FaFacebook />
+            </Link>
             </div>
             <div className="icon">
+            <Link to={`https://tweeter.com/aryavarta-trips`}>
               <FaTwitter />
+              </Link>
             </div>
             <div className="icon">
+            <Link to={`https://instagram.com/aryavarta-trips`}>
               <FaInstagram />
+              </Link>
             </div>
             <div className="icon">
+            <Link to={`https://linkedin.com/aryavarta-trips`}>
               <FaLinkedin />
+              </Link>
             </div>
           </div>
+
         </div>
       </div>
     </div>

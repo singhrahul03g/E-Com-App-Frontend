@@ -1,0 +1,26 @@
+.proDetails {
+}
+
+.increBtn {
+  background-color: rgb(136, 148, 148);
+  width: 70px;
+  border: 2px solid gray;
+  border-radius: 12px;
+}
+
+.decreBtn {
+  background-color: rgb(136, 148, 148);
+  width: 70px;
+  border: 2px solid gray;
+  border-radius: 12px;
+  margin-left: 15px;
+}
+
+.makePurBtn {
+  background-color: green;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  width: 150px;
+  height: 50px;
+  object-fit: contain;
+}

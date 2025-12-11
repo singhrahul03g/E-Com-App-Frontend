@@ -9,8 +9,8 @@ import "./Carousel.scss";
 export default function TextMobileStepper() {
   return (
     <Carousel
-        swipeable={true}
-        autoPlay={true}
+      swipeable={true}
+      autoPlay={true}
       centerMode={true}
       centerSlidePercentage={30}
       infiniteLoop={true}
